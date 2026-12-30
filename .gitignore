@@ -1,0 +1,21 @@
+node_modules/
+dist/
+docs/
+public/
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+New Microsoft Word Document.docx
+# Gốc chưa tối ưu (bản web đã nằm gọn trong public/assets/ và docs/assets/)
+/1.jpg
+/2.jpg
+/3.jpg
+/4.jpg
+/logo.jpg
+/background.png
+/video1.mp4
+/video2.mp4
+/video3.mp4
+/video4.mp4
+/menu_2-7.pdf

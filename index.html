@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tatsu Sushi &amp; More – Japanisches Restaurant &amp; Sushi in München</title>
+  <meta name="description" content="Tatsu Sushi & More in München (Westendstr. 148): Frisches Sushi, aromatische Ramen, Business Lunch und asiatische Spezialitäten. Online-Speisekarte, Abholung & Tischreservierung." />
+  <meta name="theme-color" content="#141414" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:title" content="Tatsu Sushi &amp; More – Japanische Genussmomente im Herzen Münchens" />
+  <meta property="og:description" content="Entdecken Sie frisches Sushi, aromatische Ramen und ausgewählte asiatische Spezialitäten in der Westendstr. 148, 80339 München." />
+  <meta property="og:image" content="./assets/images/og-image.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/images/apple-touch-icon.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Manrope:wght@300;400;500;600;700&family=Shippori+Mincho:wght@500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./assets/style.css" />
+
+  <!-- Schema.org Restaurant (nur verifizierte Angaben) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Tatsu Sushi & More",
+    "image": "./assets/images/og-image.jpg",
+    "logo": "./assets/images/logo.webp",
+    "servesCuisine": ["Japanisch", "Sushi", "Ramen", "Asiatisch"],
+    "email": "mailto:tatsusushimore@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Westendstr. 148",
+      "addressLocality": "München",
+      "postalCode": "80339",
+      "addressCountry": "DE"
+    },
+    "hasMap": "https://maps.app.goo.gl/ELSYmd6kctbZZr7b7",
+    "sameAs": [
+      "https://www.instagram.com/tatsusushimore",
+      "https://www.facebook.com/share/1E1t9NwES2/?mibextid=wwXIfr"
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "11:00",
+        "closes": "14:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "17:00",
+        "closes": "22:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday", "Sunday"],
+        "opens": "17:00",
+        "closes": "22:00"
+      }
+    ],
+    "acceptsReservations": "True"
+  }
+  </script>
+</head>
+<body class="bg-tatsu-cream text-tatsu-charcoal selection:bg-tatsu-red selection:text-white">
+  <!-- Cinematic Enso Intro Veil -->
+  <div id="intro-veil" aria-hidden="true">
+    <div class="relative flex flex-col items-center">
+      <svg class="w-24 h-24 text-tatsu-red" viewBox="0 0 200 200" fill="none">
+        <path class="enso-draw-path" d="M100 18 C148 16, 184 54, 182 102 C180 150, 140 184, 94 182 C46 180, 16 142, 20 96 C23 62, 46 33, 79 22" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" />
+      </svg>
+      <span class="intro-title-bloom mt-4 font-display text-2xl sm:text-3xl text-tatsu-gold-light uppercase">TATSU</span>
+    </div>
+  </div>
+  <div id="scroll-progress" aria-hidden="true"></div>
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:bg-tatsu-charcoal focus:text-tatsu-gold focus:px-4 focus:py-2 focus:rounded-lg">
+    Zum Hauptinhalt springen
+  </a>
+
+  <!-- ==================== A. HEADER / NAVIGATION ==================== -->
+  <header id="site-header" class="site-header fixed top-0 inset-x-0 z-40 py-4 text-white border-b border-transparent">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
+      <!-- Logo -->
+      <a href="#startseite" class="flex items-center gap-3 group shrink-0" aria-label="Tatsu Sushi & More Startseite">
+        <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full overflow-hidden bg-white p-0.5 border border-tatsu-gold/50 shadow-md transition-transform duration-300 group-hover:scale-105">
+          <img src="./assets/images/logo.webp" alt="Tatsu Sushi & More Drachen-Logo" class="w-full h-full object-cover rounded-full" width="48" height="48" />
+        </div>
+        <div>
+          <span class="font-display text-xl sm:text-2xl font-semibold tracking-[0.14em] text-white block leading-none">TATSU</span>
+          <span class="text-[10px] tracking-[0.26em] uppercase text-tatsu-gold font-medium">Sushi &amp; More</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Hauptnavigation" class="relative hidden lg:flex items-center gap-7 text-sm font-medium tracking-wide text-white/90">
+        <a href="#startseite" class="nav-link hover:text-tatsu-gold transition-colors">Startseite</a>
+        <a href="#ueber-uns" class="nav-link hover:text-tatsu-gold transition-colors">Über uns</a>
+        <a href="#speisekarte" class="nav-link hover:text-tatsu-gold transition-colors">Speisekarte</a>
+        <a href="#galerie" class="nav-link hover:text-tatsu-gold transition-colors">Galerie</a>
+        <a href="#reservierung" class="nav-link hover:text-tatsu-gold transition-colors">Tisch reservieren</a>
+        <a href="#kontakt" class="nav-link hover:text-tatsu-gold transition-colors">Kontakt</a>
+        <span class="nav-underline" aria-hidden="true"></span>
+      </nav>
+
+      <!-- Right Actions -->
+      <div class="flex items-center gap-2.5 sm:gap-3">
+        <button
+          type="button"
+          id="header-cart-btn"
+          aria-label="Warenkorb öffnen"
+          class="relative inline-flex items-center justify-center w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 hover:border-tatsu-gold/60 text-white transition-all"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+          </svg>
+          <span
+            id="header-cart-count"
+            class="absolute -top-1 -right-1 min-w-[20px] h-5 px-1 rounded-full bg-tatsu-red text-white text-[11px] font-bold flex items-center justify-center shadow ring-2 ring-tatsu-charcoal"
+          >0</span>
+        </button>
+
+        <a
+          href="#speisekarte"
+          class="btn-luxury-red hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-white text-xs sm:text-sm font-semibold tracking-wide border border-tatsu-gold/30"
+        >
+          Jetzt bestellen
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          aria-label="Menü öffnen"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 text-white transition-colors"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-nav-drawer" class="drawer fixed inset-0 z-50" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Mobile Navigation" inert>
+    <div id="mobile-nav-backdrop" class="absolute inset-0 bg-black/70 backdrop-blur-sm"></div>
+    <div class="drawer-panel absolute right-0 top-0 bottom-0 w-80 max-w-[85vw] bg-tatsu-charcoal text-white border-l border-tatsu-gold/25 p-6 flex flex-col justify-between shadow-2xl overflow-y-auto">
+      <div>
+        <div class="flex items-center justify-between pb-6 border-b border-white/10">
+          <div class="flex items-center gap-3">
+            <img src="./assets/images/logo.webp" alt="Tatsu Logo" class="w-10 h-10 rounded-full bg-white p-0.5" />
+            <div>
+              <span class="font-display text-lg tracking-wider block leading-none">TATSU</span>
+              <span class="text-[10px] uppercase tracking-[0.22em] text-tatsu-gold">Sushi &amp; More</span>
+            </div>
+          </div>
+          <button type="button" id="mobile-nav-close" aria-label="Menü schließen" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:text-tatsu-gold">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" /></svg>
+          </button>
+        </div>
+
+        <nav aria-label="Mobile Navigation" class="mt-6 flex flex-col gap-1">
+          <a href="#startseite" class="mobile-nav-link py-3 px-3 rounded-lg text-base font-medium hover:bg-white/5 hover:text-tatsu-gold transition-colors">Startseite</a>
+          <a href="#ueber-uns" class="mobile-nav-link py-3 px-3 rounded-lg text-base font-medium hover:bg-white/5 hover:text-tatsu-gold transition-colors">Über uns</a>
+          <a href="#speisekarte" class="mobile-nav-link py-3 px-3 rounded-lg text-base font-medium hover:bg-white/5 hover:text-tatsu-gold transition-colors">Speisekarte</a>
+          <a href="#galerie" class="mobile-nav-link py-3 px-3 rounded-lg text-base font-medium hover:bg-white/5 hover:text-tatsu-gold transition-colors">Galerie</a>
+          <a href="#reservierung" class="mobile-nav-link py-3 px-3 rounded-lg text-base font-medium hover:bg-white/5 hover:text-tatsu-gold transition-colors">Tisch reservieren</a>
+          <a href="#kontakt" class="mobile-nav-link py-3 px-3 rounded-lg text-base font-medium hover:bg-white/5 hover:text-tatsu-gold transition-colors">Kontakt</a>
+        </nav>
+      </div>
+
+      <div class="pt-6 border-t border-white/10 space-y-3">
+        <a href="#speisekarte" class="mobile-nav-link block w-full text-center py-3 rounded-full bg-tatsu-red hover:bg-tatsu-burgundy text-white font-semibold text-sm transition-colors">
+          Jetzt bestellen
+        </a>
+        <div class="text-xs text-tatsu-cream/65 space-y-1">
+          <p>Westendstr. 148 · 80339 München</p>
+          <p>Mo–Fr: 11:00–14:30 &amp; 17:00–22:00</p>
+          <p>Sa–So: 17:00–22:00 Uhr</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- ==================== B. HERO SECTION ==================== -->
+    <section id="startseite" class="relative min-h-[100svh] flex items-center justify-center bg-tatsu-charcoal text-white overflow-hidden">
+      <!-- Background Photography with Ken Burns + subtle parallax -->
+      <div class="absolute inset-0 overflow-hidden">
+        <div class="w-full h-full parallax-media" data-parallax="0.16">
+          <div class="hero-ken-burns" aria-hidden="true">
+            <img src="./assets/images/1.webp" alt="" fetchpriority="high" />
+            <template id="hero-slides">
+              <img src="./assets/images/tatsu-ramen.webp" alt="" fetchpriority="low" />
+              <img src="./assets/images/tiger-roll.webp" alt="" fetchpriority="low" />
+            </template>
+          </div>
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-b from-[#0E0D0D]/90 via-[#141414]/65 to-[#141414]"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-[#0E0D0D]/65 via-transparent to-[#0E0D0D]/60"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(167,25,48,0.16)_0%,transparent_62%)]"></div>
+      </div>
+
+      <!-- Layered gold threads drift along the bottom edges, clear of the text. -->
+      <svg class="hero-tides" viewBox="0 0 1440 300" preserveAspectRatio="none" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="tide-gold">
+            <stop stop-color="#C8A76B" />
+            <stop offset=".45" stop-color="#E2C99A" />
+            <stop offset="1" stop-color="#C8A76B" stop-opacity="0" />
+          </linearGradient>
+          <g id="tide-lines" stroke="url(#tide-gold)" stroke-width=".85">
+            <path d="M-80 36C170 15 184 309 594 232" />
+            <path d="M-80 47C175 17 185 298 594 240" />
+            <path d="M-80 58C180 19 186 287 594 248" />
+            <path d="M-80 69C185 21 187 276 594 256" />
+            <path d="M-80 80C190 23 188 265 594 264" />
+            <path d="M-80 91C195 25 189 254 594 272" />
+            <path d="M-80 102C200 27 190 243 594 280" />
+            <path d="M-80 113C205 29 191 232 594 288" />
+          </g>
+        </defs>
+        <g class="tide-layer"><use href="#tide-lines" /></g>
+        <g transform="translate(1440 -12) scale(-1 1)">
+          <g class="tide-layer tide-back"><use href="#tide-lines" /></g>
+        </g>
+      </svg>
+
+      <!-- Ambient Floating Champagne Gold Embers -->
+      <div class="gold-embers" aria-hidden="true">
+        <span class="gold-ember w-1.5 h-1.5" style="left:12%; --dur:13s; --delay:0s; --drift:28px;"></span>
+        <span class="gold-ember w-1 h-1" style="left:24%; --dur:16s; --delay:2s; --drift:-22px;"></span>
+        <span class="gold-ember w-2 h-2" style="left:36%; --dur:14s; --delay:4.5s; --drift:34px;"></span>
+        <span class="gold-ember w-1 h-1" style="left:48%; --dur:18s; --delay:1s; --drift:-18px;"></span>
+        <span class="gold-ember w-1.5 h-1.5" style="left:61%; --dur:12.5s; --delay:3s; --drift:20px;"></span>
+        <span class="gold-ember w-1 h-1" style="left:74%; --dur:15s; --delay:5.5s; --drift:-30px;"></span>
+        <span class="gold-ember w-2 h-2" style="left:85%; --dur:13.5s; --delay:2.2s; --drift:16px;"></span>
+        <span class="gold-ember w-1 h-1" style="left:92%; --dur:17s; --delay:6s; --drift:-24px;"></span>
+      </div>
+
+      <!-- Architectural Champagne Corner Frame (Desktop) -->
+      <div class="hero-frame pointer-events-none hidden lg:block absolute inset-8 border border-tatsu-gold/15 rounded-3xl">
+        <span class="absolute top-16 left-7 text-[10px] uppercase tracking-[0.3em] text-tatsu-gold/55">48°08&apos;N · 11°31&apos;E</span>
+        <span class="absolute top-16 right-7 text-[10px] uppercase tracking-[0.3em] text-tatsu-gold/55">München Westend</span>
+      </div>
+
+      <!-- Subtle Vertical Japanese Calligraphy Accents -->
+      <span class="pointer-events-none hidden xl:block jp-vertical float-slow absolute left-14 top-1/2 -translate-y-1/2 text-5xl text-tatsu-gold/[0.11]" aria-hidden="true">辰寿司</span>
+      <span class="pointer-events-none hidden xl:block jp-vertical float-slow absolute right-14 top-1/2 -translate-y-1/2 text-5xl text-tatsu-gold/[0.11]" style="animation-delay: -3s;" aria-hidden="true">一期一会</span>
+
+      <!-- Decorative Japanese Enso Ring SVG -->
+      <svg class="pointer-events-none absolute w-[520px] h-[520px] sm:w-[720px] sm:h-[720px] text-tatsu-gold enso-breathe" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+        <path class="enso-draw-path" d="M100 18 C148 16, 184 54, 182 102 C180 150, 140 184, 94 182 C46 180, 16 142, 20 96 C23 62, 46 33, 79 22" stroke="currentColor" stroke-width="4" stroke-linecap="round" />
+        <g class="enso-orbit" stroke="#E2C99A" stroke-linecap="round">
+          <circle cx="100" cy="100" r="86" stroke-width=".28" stroke-dasharray="86 16 7 165 112 154.36" />
+          <circle cx="186" cy="100" r=".85" fill="#FFF3D1" stroke-width=".25" />
+          <circle cx="186" cy="100" r="1.9" stroke-width=".2" />
+        </g>
+      </svg>
+
+      <!-- Hero Content -->
+      <div class="relative z-10 max-w-5xl mx-auto px-5 sm:px-8 pt-28 pb-24 text-center">
+        <div class="hero-stagger hero-stagger-1 inline-flex items-center gap-3 px-4 py-1.5 rounded-full bg-black/35 border border-tatsu-gold/40 backdrop-blur-md mb-6 shadow-lg">
+          <span class="w-1.5 h-1.5 rounded-full bg-tatsu-red"></span>
+          <span class="text-[11px] sm:text-xs uppercase tracking-[0.3em] text-tatsu-gold-light font-medium">München · Westendstraße 148</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-tatsu-red"></span>
+        </div>
+
+        <h1 class="hero-title font-display text-5xl sm:text-7xl lg:text-[6rem] font-semibold tracking-[0.08em] leading-[1.0] text-white drop-shadow-[0_12px_35px_rgba(0,0,0,0.6)]">
+          <span>TATSU</span> <span>SUSHI</span> <span>&amp;</span> <span>MORE</span>
+        </h1>
+
+        <div class="hero-stagger hero-stagger-3 mt-5 flex items-center justify-center gap-4">
+          <span class="h-px w-12 sm:w-20 bg-gradient-to-r from-transparent to-tatsu-gold/70"></span>
+          <span class="hanko-seal" aria-hidden="true">辰</span>
+          <span class="h-px w-12 sm:w-20 bg-gradient-to-l from-transparent to-tatsu-gold/70"></span>
+        </div>
+
+        <p class="hero-stagger hero-stagger-3 font-display italic text-2xl sm:text-3xl lg:text-[2.45rem] text-tatsu-gold-light mt-4 font-normal tracking-wide">
+          Japanische Genussmomente im Herzen Münchens
+        </p>
+
+        <p class="hero-stagger hero-stagger-4 max-w-2xl mx-auto mt-6 text-sm sm:text-base lg:text-lg text-tatsu-cream/85 leading-relaxed font-light">
+          Entdecken Sie frisches Sushi, aromatische Ramen und ausgewählte asiatische Spezialitäten – mit Leidenschaft zubereitet und stilvoll serviert.
+        </p>
+
+        <div class="hero-stagger hero-stagger-5 mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a
+            href="#speisekarte"
+            class="btn-luxury-red w-full sm:w-auto px-9 py-4 rounded-full text-white font-semibold text-xs sm:text-sm tracking-[0.18em] uppercase border border-tatsu-gold/35 inline-flex items-center justify-center gap-2.5"
+          >
+            <span>Speisekarte entdecken</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" /></svg>
+          </a>
+          <a
+            href="#reservierung"
+            class="w-full sm:w-auto px-9 py-4 rounded-full bg-white/[0.06] hover:bg-white/[0.14] text-white font-semibold text-xs sm:text-sm tracking-[0.18em] uppercase border border-tatsu-gold/55 backdrop-blur-md transition-all hover:-translate-y-0.5 hover:border-tatsu-gold"
+          >
+            Tisch reservieren
+          </a>
+        </div>
+
+        <!-- Architectural Glass Opening Hours Pill -->
+        <div class="hero-stagger hero-stagger-5 mt-14 inline-flex flex-wrap items-center justify-center gap-x-6 gap-y-2 px-6 py-3 rounded-full bg-black/40 backdrop-blur-md border border-tatsu-gold/20 text-xs text-tatsu-cream/80 tracking-wide">
+          <span><strong class="text-tatsu-gold font-semibold">Mo–Fr:</strong> 11:00–14:30 &amp; 17:00–22:00 Uhr</span>
+          <span class="hidden sm:inline text-tatsu-gold/40">|</span>
+          <span><strong class="text-tatsu-gold font-semibold">Sa–So:</strong> 17:00–22:00 Uhr</span>
+        </div>
+      </div>
+
+      <button type="button" id="hero-pause" hidden aria-label="Animation pausieren" class="absolute z-10 right-5 bottom-7 lg:right-14 lg:bottom-14 w-11 h-11 rounded-full bg-black/40 text-tatsu-gold-light hover:text-white transition-colors">
+        <svg viewBox="0 0 44 44" fill="none" stroke="currentColor" aria-hidden="true">
+          <circle cx="22" cy="22" r="20" opacity=".24" />
+          <circle class="slide-timer" cx="22" cy="22" r="20" pathLength="100" transform="rotate(-90 22 22)" />
+          <path class="pause-icon" d="M19 17v10m6-10v10" stroke-width="2.5" stroke-linecap="round" />
+          <path class="play-icon" d="M19 16l9 6-9 6z" fill="currentColor" stroke-linejoin="round" />
+        </svg>
+      </button>
+
+      <!-- Scroll Indicator -->
+      <a href="#ueber-uns" aria-label="Entdecken – Weiter zu Über uns" class="absolute bottom-7 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-tatsu-gold/80 hover:text-tatsu-gold transition-colors">
+        <span class="text-[10px] uppercase tracking-[0.28em]">Entdecken</span>
+        <span class="w-5 h-8 rounded-full border border-tatsu-gold/50 flex justify-center pt-1.5">
+          <span class="w-1 h-2 rounded-full bg-tatsu-gold scroll-dot"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- ==================== C. ABOUT US – ÜBER UNS ==================== -->
+    <section id="ueber-uns" class="relative py-24 sm:py-32 lg:py-36 washi-surface overflow-hidden">
+      <div class="gold-hairline absolute top-0 inset-x-0"></div>
+      <span class="pointer-events-none hidden xl:block jp-vertical absolute right-8 top-24 text-7xl text-tatsu-gold/[0.12]" aria-hidden="true">和食の心</span>
+
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-14 lg:gap-16 items-center">
+          <!-- Left: Editorial Magazine Dual-Frame Visual -->
+          <div class="lg:col-span-6 reveal reveal-left">
+            <div class="relative max-w-md mx-auto lg:max-w-none lg:pr-8 lg:pb-8">
+              <div class="absolute -top-4 -left-4 w-28 h-28 border-t-2 border-l-2 border-tatsu-gold/55 rounded-tl-3xl pointer-events-none"></div>
+              <div class="relative rounded-3xl overflow-hidden bg-tatsu-charcoal shadow-luxury aspect-[4/5] border border-tatsu-gold/25">
+                <video
+                  class="w-full h-full object-cover"
+                  muted
+                  loop
+                  playsinline
+                  preload="none"
+                  poster="./assets/videos/sushi-rolls-poster.webp"
+                  aria-label="Einblick in die frisch zubereiteten Sushi-Kreationen bei Tatsu Sushi & More"
+                >
+                  <source src="./assets/videos/sushi-rolls.mp4" type="video/mp4" />
+                  <img src="./assets/images/1.webp" alt="Sushi und asiatische Spezialitäten bei Tatsu Sushi & More" class="w-full h-full object-cover" loading="lazy" />
+                </video>
+                <div class="absolute inset-0 bg-gradient-to-t from-tatsu-charcoal/65 via-transparent to-transparent pointer-events-none"></div>
+                <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs text-white/95 bg-tatsu-charcoal/70 backdrop-blur-md px-4 py-3 rounded-2xl border border-tatsu-gold/30">
+                  <span class="font-display italic text-lg text-tatsu-gold-light">Tatsu · München Westend</span>
+                  <span class="uppercase tracking-[0.22em] text-[10px] text-tatsu-cream/80">Sushi · Ramen</span>
+                </div>
+              </div>
+
+              <!-- Overlapping Editorial Close-Up Inset (Desktop) -->
+              <div data-scroll-float class="hidden sm:block absolute -bottom-2 right-0 w-40 lg:w-44 aspect-square rounded-2xl overflow-hidden border-4 border-tatsu-cream shadow-2xl bg-tatsu-charcoal parallax-media">
+                <img src="./assets/images/2.webp" alt="Nahaufnahme flambierte Spezial Sushi Roll" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Story & Philosophy -->
+          <div class="lg:col-span-6 reveal reveal-right reveal-delay-1">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="h-px w-12 bg-tatsu-red"></span>
+              <span class="text-xs uppercase tracking-[0.3em] text-tatsu-red font-semibold">Über uns</span>
+            </div>
+
+            <h2 class="font-display text-4xl sm:text-5xl lg:text-[3.75rem] font-semibold text-tatsu-charcoal leading-[1.06]">
+              Mehr als Sushi. <span class="italic text-tatsu-burgundy block sm:inline">Ein Erlebnis.</span>
+            </h2>
+
+            <p class="mt-7 text-base sm:text-lg text-tatsu-charcoal/80 leading-relaxed">
+              Bei Tatsu Sushi &amp; More erwartet Sie eine vielfältige Auswahl japanischer und asiatischer Spezialitäten. Von kunstvoll zubereiteten Sushi-Kreationen über herzhafte Ramen bis hin zu aromatischen warmen Gerichten – entdecken Sie Genuss in besonderer Atmosphäre.
+            </p>
+
+            <div class="story-cards mt-9 grid sm:grid-cols-3 gap-4">
+              <div class="p-5 rounded-2xl bg-white/90 border border-tatsu-gold/30 shadow-sm hover:border-tatsu-gold transition-colors">
+                <span class="font-display text-xs tracking-[0.25em] text-tatsu-gold font-semibold">01</span>
+                <p class="font-display text-2xl font-semibold text-tatsu-charcoal mt-1">Sushi-Kunst</p>
+                <p class="text-xs text-tatsu-charcoal/70 mt-1.5 leading-relaxed">Sashimi, Nigiri, Inside Outside &amp; flambierte Spezial Rolls</p>
+              </div>
+              <div class="p-5 rounded-2xl bg-white/90 border border-tatsu-gold/30 shadow-sm hover:border-tatsu-gold transition-colors">
+                <span class="font-display text-xs tracking-[0.25em] text-tatsu-gold font-semibold">02</span>
+                <p class="font-display text-2xl font-semibold text-tatsu-charcoal mt-1">Ramen &amp; Bowls</p>
+                <p class="text-xs text-tatsu-charcoal/70 mt-1.5 leading-relaxed">Aromatische Brühen, Udon, Currys &amp; Bowls nach Wunsch</p>
+              </div>
+              <div class="p-5 rounded-2xl bg-white/90 border border-tatsu-gold/30 shadow-sm hover:border-tatsu-gold transition-colors">
+                <span class="font-display text-xs tracking-[0.25em] text-tatsu-gold font-semibold">03</span>
+                <p class="font-display text-2xl font-semibold text-tatsu-charcoal mt-1">Mittagsmenü</p>
+                <p class="text-xs text-tatsu-charcoal/70 mt-1.5 leading-relaxed">Business Lunch werktags von 11:00 bis 14:00 Uhr</p>
+              </div>
+            </div>
+
+            <div class="mt-10 flex flex-wrap items-center gap-4">
+              <a
+                href="#speisekarte"
+                class="btn-luxury-red inline-flex items-center gap-2.5 px-8 py-4 rounded-full text-white text-xs sm:text-sm font-semibold tracking-[0.14em] uppercase border border-tatsu-gold/30"
+              >
+                <span>Unsere Speisekarte</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" /></svg>
+              </a>
+              <a
+                href="#reservierung"
+                class="inline-flex items-center gap-2 px-7 py-4 rounded-full border border-tatsu-charcoal/25 hover:border-tatsu-red text-tatsu-charcoal hover:text-tatsu-red text-xs sm:text-sm font-semibold tracking-[0.12em] uppercase transition-colors"
+              >
+                Tisch reservieren
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== D. SIGNATURE DISHES ==================== -->
+    <section id="spezialitaeten" class="relative py-24 sm:py-32 obsidian-surface text-white overflow-hidden">
+      <div class="gold-hairline absolute top-0 inset-x-0"></div>
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 reveal">
+          <div>
+            <div class="flex items-center gap-3 mb-3">
+              <span class="h-px w-12 bg-tatsu-gold"></span>
+              <span class="text-xs uppercase tracking-[0.3em] text-tatsu-gold font-semibold">Empfehlungen des Hauses</span>
+            </div>
+            <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl font-semibold text-white leading-tight">
+              Unsere <span class="italic text-tatsu-gold-light">Spezialitäten</span>
+            </h2>
+          </div>
+          <p class="max-w-md text-sm text-tatsu-cream/70 leading-relaxed">
+            Ausgewählte Highlights aus unserer aktuellen Speisekarte – frisch zubereitet und direkt wählbar für Ihre Bestellung zur Abholung.
+          </p>
+        </div>
+
+        <!-- Populated dynamically from src/data/menu.json -->
+        <div id="signature-dishes-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7"></div>
+      </div>
+    </section>
+
+    <!-- ==================== E. SPEISEKARTE – ONLINE MENU ==================== -->
+    <section id="speisekarte" class="relative py-24 sm:py-32 washi-surface">
+      <div class="gold-hairline absolute top-0 inset-x-0"></div>
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto reveal">
+          <div class="inline-flex items-center gap-3 mb-3">
+            <span class="h-px w-10 bg-tatsu-red"></span>
+            <span class="text-xs uppercase tracking-[0.3em] text-tatsu-red font-semibold">Online-Speisekarte</span>
+            <span class="h-px w-10 bg-tatsu-red"></span>
+          </div>
+          <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl font-semibold text-tatsu-charcoal">
+            Unsere Speisekarte
+          </h2>
+          <p class="mt-4 text-sm sm:text-base text-tatsu-charcoal/75">
+            Alle Gerichte, Varianten, Preise und Allergene direkt aus unserer aktuellen Speisekarte. Stellen Sie Ihre Wunschbestellung bequem zusammen.
+          </p>
+        </div>
+
+        <!-- Business Lunch Live Status Ribbon -->
+        <div id="business-lunch-banner" class="mt-10 rounded-3xl border border-tatsu-gold/40 bg-tatsu-charcoal text-white p-5 sm:p-6 shadow-luxury flex flex-col sm:flex-row sm:items-center justify-between gap-4 reveal seigaiha-dark">
+          <div class="flex items-start sm:items-center gap-4">
+            <div id="bl-status-dot" class="w-3 h-3 rounded-full bg-tatsu-gold mt-1.5 sm:mt-0 shrink-0"></div>
+            <div>
+              <div class="flex flex-wrap items-center gap-2.5">
+                <span class="font-display text-2xl font-semibold text-white">Mittagsmenü (Business Lunch)</span>
+                <span class="text-[11px] font-semibold uppercase tracking-wider px-3 py-0.5 rounded-full bg-tatsu-red/25 text-tatsu-gold-light border border-tatsu-gold/40">Mo–Fr · 11:00–14:00 Uhr</span>
+              </div>
+              <p id="bl-status-text" class="text-xs sm:text-sm text-tatsu-cream/75 mt-1"></p>
+            </div>
+          </div>
+          <button
+            type="button"
+            id="jump-to-lunch-btn"
+            class="shrink-0 self-start sm:self-center px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider border border-tatsu-gold/55 text-tatsu-gold-light hover:bg-tatsu-gold hover:text-tatsu-charcoal transition-colors"
+          >
+            Mittagsmenü ansehen
+          </button>
+        </div>
+
+        <!-- Search, Quick Filters & PDF / Allergens Controls -->
+        <div class="reveal mt-8 bg-white rounded-2xl border border-tatsu-gold/25 p-4 sm:p-5 shadow-sm space-y-4">
+          <div class="flex flex-col lg:flex-row gap-3 lg:items-center justify-between">
+            <!-- Search -->
+            <div class="relative flex-1 max-w-xl">
+              <svg class="w-4 h-4 text-tatsu-charcoal/45 absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+              </svg>
+              <input
+                type="search"
+                id="menu-search-input"
+                placeholder="Gericht, Zutat oder Nummer suchen (z. B. Ramen, Tiger Roll, 183)…"
+                aria-label="Speisekarte durchsuchen"
+                class="w-full pl-11 pr-4 py-3 rounded-xl bg-tatsu-cream/60 border border-tatsu-gold/25 text-sm text-tatsu-charcoal placeholder:text-tatsu-charcoal/45 focus:bg-white focus:border-tatsu-red focus:outline-none transition-colors"
+              />
+            </div>
+
+            <!-- Action Buttons: Allergens & PDF -->
+            <div class="flex flex-wrap items-center gap-2.5">
+              <button
+                type="button"
+                id="open-allergens-btn"
+                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-tatsu-gold/40 bg-tatsu-cream/60 hover:bg-tatsu-cream text-xs sm:text-sm font-medium text-tatsu-charcoal transition-colors"
+              >
+                <svg class="w-4 h-4 text-tatsu-burgundy" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z" /></svg>
+                Allergene &amp; Zusatzstoffe
+              </button>
+              <a
+                href="./assets/menu/tatsu-speisekarte.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-tatsu-charcoal hover:bg-tatsu-red text-white text-xs sm:text-sm font-medium transition-colors"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m.75 12 3 3m0 0 3-3m-3 3v-6m-1.5-9H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" /></svg>
+                PDF-Speisekarte
+              </a>
+            </div>
+          </div>
+
+          <!-- Attribute / Type Filter Chips -->
+          <div class="flex flex-wrap items-center gap-2 pt-1" role="group" aria-label="Filter nach Speiseart">
+            <button type="button" data-filter="all" class="menu-filter-chip is-active px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors bg-tatsu-charcoal text-white">Alle Gerichte</button>
+            <button type="button" data-filter="vegetarian" class="menu-filter-chip px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors bg-tatsu-cream text-tatsu-charcoal hover:bg-tatsu-gold/20">Vegetarisch</button>
+            <button type="button" data-filter="spicy" class="menu-filter-chip px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors bg-tatsu-cream text-tatsu-charcoal hover:bg-tatsu-gold/20">Scharf</button>
+            <button type="button" data-filter="sushi" class="menu-filter-chip px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors bg-tatsu-cream text-tatsu-charcoal hover:bg-tatsu-gold/20">Sushi</button>
+            <button type="button" data-filter="warme-kueche" class="menu-filter-chip px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors bg-tatsu-cream text-tatsu-charcoal hover:bg-tatsu-gold/20">Warme Küche &amp; Ramen</button>
+            <button type="button" data-filter="getraenke" class="menu-filter-chip px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors bg-tatsu-cream text-tatsu-charcoal hover:bg-tatsu-gold/20">Getränke</button>
+          </div>
+        </div>
+
+        <!-- Sticky Scrollable Category Tabs -->
+        <div class="sticky top-[72px] z-20 -mx-5 sm:-mx-6 lg:-mx-8 px-5 sm:px-6 lg:px-8 py-3 mt-5 bg-tatsu-cream/95 backdrop-blur-md border-y border-tatsu-gold/20">
+          <div id="menu-category-tabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5" role="tablist" aria-label="Speisekarten-Kategorien"></div>
+        </div>
+
+        <!-- Active Category Info & Results Count -->
+        <div id="menu-category-header" class="mt-6 mb-4 flex flex-col sm:flex-row sm:items-end justify-between gap-2"></div>
+
+        <!-- Menu Cards / List -->
+        <div id="menu-items-container" class="grid md:grid-cols-2 gap-3.5 sm:gap-4"></div>
+
+        <!-- Compact Pagination Controls -->
+        <div id="menu-pagination" class="mt-8 text-center"></div>
+      </div>
+    </section>
+
+    <!-- ==================== F. GALERIE – FOOD & ATMOSPHERE ==================== -->
+    <section id="galerie" class="relative py-24 sm:py-32 obsidian-surface text-white overflow-hidden">
+      <div class="gold-hairline absolute top-0 inset-x-0"></div>
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto reveal">
+          <div class="inline-flex items-center gap-3 mb-3">
+            <span class="h-px w-8 bg-tatsu-gold"></span>
+            <span class="text-xs uppercase tracking-[0.28em] text-tatsu-gold font-semibold">Galerie &amp; Atmosphäre</span>
+            <span class="h-px w-8 bg-tatsu-gold"></span>
+          </div>
+          <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl font-semibold text-white">
+            Ein Blick in unsere <span class="italic text-tatsu-gold-light">Genusswelt</span>
+          </h2>
+          <p class="mt-4 text-sm sm:text-base text-tatsu-cream/75">
+            Authentische Einblicke in unsere Küche, kunstvoll angerichtete Sushi-Platten und die besondere Stimmung bei Tatsu Sushi &amp; More.
+          </p>
+        </div>
+
+        <!-- Featured Collage Showcase (background.webp) -->
+        <div class="mt-12 reveal reveal-scale">
+          <figure class="relative rounded-3xl overflow-hidden border border-tatsu-gold/30 shadow-luxury group">
+            <img
+              src="./assets/images/background.webp"
+              width="1420" height="540"
+              alt="Collage aus Restaurant-Ambiente, Außenansicht, Sushi-Kreationen und Mango Sticky Rice bei Tatsu Sushi & More"
+              class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-[1.02]"
+              loading="lazy"
+            />
+            <figcaption class="bg-tatsu-obsidian/90 px-5 py-3.5 text-xs sm:text-sm text-tatsu-cream/80 flex flex-wrap items-center justify-between gap-2 border-t border-tatsu-gold/20">
+              <span>Ambiente &amp; Kulinarik · Tatsu Sushi &amp; More, Westendstr. 148</span>
+              <button type="button" data-lightbox-src="./assets/images/background.webp" data-lightbox-alt="Tatsu Sushi & More Restaurant-Collage" class="text-tatsu-gold hover:underline text-xs font-semibold">
+                Vollbild ansehen
+              </button>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Asymmetric Photo Bento Grid (1.webp – 4.webp) -->
+        <div class="photo-grid mt-8 grid grid-cols-1 md:grid-cols-12 gap-5">
+          <button
+            type="button"
+            data-lightbox-src="./assets/images/1.webp"
+            data-lightbox-alt="Flambierte Sushi Roll und asiatischer Garnelensalat bei Tatsu Sushi & More"
+            class="md:col-span-5 group relative block w-full h-[420px] md:h-[600px] rounded-2xl overflow-hidden border border-tatsu-gold/20 hover:border-tatsu-gold/60 bg-tatsu-obsidian text-left transition-colors shadow-luxury"
+          >
+            <img src="./assets/images/1.webp" alt="Sushi Roll und Garnelensalat am Tisch" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105" loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent opacity-85 group-hover:opacity-95 transition-opacity"></div>
+            <span class="absolute top-4 right-4 w-9 h-9 rounded-full bg-black/50 backdrop-blur-md border border-tatsu-gold/35 text-tatsu-gold-light flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300" aria-hidden="true">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607ZM10.5 7.5v6m3-3h-6" /></svg>
+            </span>
+            <div class="absolute bottom-5 left-5 right-5">
+              <p class="font-display text-2xl sm:text-3xl text-white leading-tight">Genuss am Tisch</p>
+              <p class="text-xs text-tatsu-gold-light mt-1">Spezial Rolls, Salat &amp; Weißwein</p>
+            </div>
+          </button>
+
+          <div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 md:grid-rows-2 gap-5 md:h-[600px]">
+            <button
+              type="button"
+              data-lightbox-src="./assets/images/2.webp"
+              data-lightbox-alt="Nahaufnahme einer flambierten Spezial Sushi Roll mit Tobiko"
+              class="group relative block w-full h-64 sm:h-72 md:h-full rounded-2xl overflow-hidden border border-tatsu-gold/20 hover:border-tatsu-gold/60 bg-tatsu-obsidian text-left transition-colors shadow-luxury"
+            >
+              <img src="./assets/images/2.webp" alt="Nahaufnahme Sushi Roll mit flambiertem Fisch und Tobiko" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent"></div>
+              <span class="absolute top-3.5 right-3.5 w-8 h-8 rounded-full bg-black/50 backdrop-blur-md border border-tatsu-gold/35 text-tatsu-gold-light flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300" aria-hidden="true">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607ZM10.5 7.5v6m3-3h-6" /></svg>
+              </span>
+              <div class="absolute bottom-4 left-4 right-4">
+                <p class="font-display text-xl sm:text-2xl text-white leading-tight">Flambierte Spezial Rolls</p>
+                <p class="text-xs text-tatsu-gold-light mt-0.5">Fein abgestimmte Saucen &amp; Tobiko</p>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              data-lightbox-src="./assets/images/3.webp"
+              data-lightbox-alt="Frischer asiatischer Salat mit Garnelen, Minze und Koriander"
+              class="group relative block w-full h-64 sm:h-72 md:h-full rounded-2xl overflow-hidden border border-tatsu-gold/20 hover:border-tatsu-gold/60 bg-tatsu-obsidian text-left transition-colors shadow-luxury"
+            >
+              <img src="./assets/images/3.webp" alt="Asiatischer Salat mit Garnelen und frischen Kräutern" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent"></div>
+              <span class="absolute top-3.5 right-3.5 w-8 h-8 rounded-full bg-black/50 backdrop-blur-md border border-tatsu-gold/35 text-tatsu-gold-light flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300" aria-hidden="true">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607ZM10.5 7.5v6m3-3h-6" /></svg>
+              </span>
+              <div class="absolute bottom-4 left-4 right-4">
+                <p class="font-display text-xl sm:text-2xl text-white leading-tight">Aromatische Vorspeisen</p>
+                <p class="text-xs text-tatsu-gold-light mt-0.5">Garnelen, frische Kräuter &amp; Hausdressing</p>
+              </div>
+            </button>
+
+            <button
+              type="button"
+              data-lightbox-src="./assets/images/4.webp"
+              data-lightbox-alt="Großes Sushi-Set auf Holzbrücken mit Sashimi, Nigiri, Crunchy und Inside Out Rolls"
+              class="sm:col-span-2 group relative block w-full h-64 sm:h-72 md:h-full rounded-2xl overflow-hidden border border-tatsu-gold/20 hover:border-tatsu-gold/60 bg-tatsu-obsidian text-left transition-colors shadow-luxury"
+            >
+              <img src="./assets/images/4.webp" alt="Sushi Menü Platte bei Tatsu Sushi & More" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent"></div>
+              <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between gap-4">
+                <div>
+                  <p class="font-display text-2xl sm:text-3xl text-white leading-tight">Sushi Menüs zum Teilen</p>
+                  <p class="text-xs text-tatsu-gold-light mt-0.5">Sashimi, Nigiri, Maki, Inside Outside &amp; Crunchy Rolls</p>
+                </div>
+                <span class="shrink-0 text-[10px] uppercase tracking-[0.2em] text-tatsu-gold-light bg-black/55 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-tatsu-gold/35 group-hover:bg-tatsu-red group-hover:text-white group-hover:border-tatsu-red transition-colors">Vergrößern</span>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Video Reels Showcase (video1 – video4) -->
+        <div class="mt-14">
+          <div class="reveal flex items-center justify-between gap-4 mb-6">
+            <div>
+              <p class="text-xs uppercase tracking-[0.25em] text-tatsu-gold font-semibold">Bewegte Eindrücke</p>
+              <h3 class="font-display text-3xl text-white mt-1">Impressionen aus dem Restaurant</h3>
+            </div>
+            <p class="hidden sm:block text-xs text-tatsu-cream/60">Klicken Sie auf ein Video zum Abspielen</p>
+          </div>
+
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+            <!-- Video Card 1 -->
+            <div class="video-card relative rounded-2xl overflow-hidden bg-tatsu-obsidian border border-white/10 aspect-[9/16] group">
+              <video class="gallery-video w-full h-full object-cover" preload="none" playsinline muted loop poster="./assets/videos/video1-poster.webp">
+                <source src="./assets/videos/video1.mp4" type="video/mp4" />
+                <img src="./assets/images/1.webp" alt="Tatsu Sushi Impression 1" class="w-full h-full object-cover" />
+              </video>
+              <div class="video-overlay absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent flex flex-col justify-between p-3.5 transition-opacity">
+                <div class="flex justify-end">
+                  <button type="button" class="video-mute-btn w-9 h-9 rounded-full bg-black/55 hover:bg-black/80 text-white border border-white/20 flex items-center justify-center" aria-label="Ton ein- oder ausschalten" data-muted="true">
+                    <svg class="w-4 h-4 icon-muted" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 9.75 19.5 12m0 0 2.25 2.25M19.5 12l2.25-2.25M19.5 12l-2.25 2.25m-10.5-6 4.72-4.72a.75.75 0 0 1 1.28.53v15.88a.75.75 0 0 1-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.009 9.009 0 0 1 2.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75Z" /></svg>
+                    <svg class="w-4 h-4 icon-unmuted hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 0 1 0 12.728M16.463 8.288a5.25 5.25 0 0 1 0 7.424M6.75 8.25l4.72-4.72a.75.75 0 0 1 1.28.53v15.88a.75.75 0 0 1-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.009 9.009 0 0 1 2.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75Z" /></svg>
+                  </button>
+                </div>
+                <button type="button" class="video-play-btn mx-auto w-14 h-14 rounded-full bg-tatsu-red/90 hover:bg-tatsu-red text-white flex items-center justify-center shadow-xl border border-tatsu-gold/40 transition-transform group-hover:scale-105" aria-label="Video abspielen oder pausieren">
+                  <svg class="w-6 h-6 ml-0.5 icon-play" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg>
+                  <svg class="w-6 h-6 icon-pause hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z" /></svg>
+                </button>
+                <p class="text-xs text-white/90 font-medium">Sushi &amp; Salat am Tisch</p>
+              </div>
+            </div>
+
+            <!-- Video Card 2 -->
+            <div class="video-card relative rounded-2xl overflow-hidden bg-tatsu-obsidian border border-white/10 aspect-[9/16] group">
+              <video class="gallery-video w-full h-full object-cover" preload="none" playsinline muted loop poster="./assets/videos/video2-poster.webp">
+                <source src="./assets/videos/video2.mp4" type="video/mp4" />
+                <img src="./assets/images/2.webp" alt="Tatsu Sushi Impression 2" class="w-full h-full object-cover" />
+              </video>
+              <div class="video-overlay absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent flex flex-col justify-between p-3.5 transition-opacity">
+                <div class="flex justify-end">
+                  <button type="button" class="video-mute-btn w-9 h-9 rounded-full bg-black/55 hover:bg-black/80 text-white border border-white/20 flex items-center justify-center" aria-label="Ton ein- oder ausschalten" data-muted="true">
+                    <svg class="w-4 h-4 icon-muted" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 9.75 19.5 12m0 0 2.25 2.25M19.5 12l2.25-2.25M19.5 12l-2.25 2.25m-10.5-6 4.72-4.72a.75.75 0 0 1 1.28.53v15.88a.75.75 0 0 1-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.009 9.009 0 0 1 2.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75Z" /></svg>
+                    <svg class="w-4 h-4 icon-unmuted hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 0 1 0 12.728M16.463 8.288a5.25 5.25 0 0 1 0 7.424M6.75 8.25l4.72-4.72a.75.75 0 0 1 1.28.53v15.88a.75.75 0 0 1-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.009 9.009 0 0 1 2.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75Z" /></svg>
+                  </button>
+                </div>
+                <button type="button" class="video-play-btn mx-auto w-14 h-14 rounded-full bg-tatsu-red/90 hover:bg-tatsu-red text-white flex items-center justify-center shadow-xl border border-tatsu-gold/40 transition-transform group-hover:scale-105" aria-label="Video abspielen oder pausieren">
+                  <svg class="w-6 h-6 ml-0.5 icon-play" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg>
+                  <svg class="w-6 h-6 icon-pause hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z" /></svg>
+                </button>
+                <p class="text-xs text-white/90 font-medium">Sushi-Platte &amp; Ambiente</p>
+              </div>
+            </div>
+
+            <!-- Video Card 3 -->
+            <div class="video-card relative rounded-2xl overflow-hidden bg-tatsu-obsidian border border-white/10 aspect-[9/16] group">
+              <video class="gallery-video w-full h-full object-cover" preload="none" playsinline muted loop poster="./assets/videos/video3-poster.webp">
+                <source src="./assets/videos/video3.mp4" type="video/mp4" />
+                <img src="./assets/images/4.webp" alt="Tatsu Sushi Impression 3" class="w-full h-full object-cover" />
+              </video>
+              <div class="video-overlay absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent flex flex-col justify-between p-3.5 transition-opacity">
+                <div class="flex justify-end">
+                  <button type="button" class="video-mute-btn w-9 h-9 rounded-full bg-black/55 hover:bg-black/80 text-white border border-white/20 flex items-center justify-center" aria-label="Ton ein- oder ausschalten" data-muted="true">
+                    <svg class="w-4 h-4 icon-muted" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 9.75 19.5 12m0 0 2.25 2.25M19.5 12l2.25-2.25M19.5 12l-2.25 2.25m-10.5-6 4.72-4.72a.75.75 0 0 1 1.28.53v15.88a.75.75 0 0 1-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.009 9.009 0 0 1 2.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75Z" /></svg>
+                    <svg class="w-4 h-4 icon-unmuted hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 0 1 0 12.728M16.463 8.288a5.25 5.25 0 0 1 0 7.424M6.75 8.25l4.72-4.72a.75.75 0 0 1 1.28.53v15.88a.75.75 0 0 1-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.009 9.009 0 0 1 2.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75Z" /></svg>
+                  </button>
+                </div>
+                <button type="button" class="video-play-btn mx-auto w-14 h-14 rounded-full bg-tatsu-red/90 hover:bg-tatsu-red text-white flex items-center justify-center shadow-xl border border-tatsu-gold/40 transition-transform group-hover:scale-105" aria-label="Video abspielen oder pausieren">
+                  <svg class="w-6 h-6 ml-0.5 icon-play" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg>
+                  <svg class="w-6 h-6 icon-pause hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z" /></svg>
+                </button>
+                <p class="text-xs text-white/90 font-medium">Trockeneis-Präsentation</p>
+              </div>
+            </div>
+
+            <!-- Video Card 4 -->
+            <div class="video-card relative rounded-2xl overflow-hidden bg-tatsu-obsidian border border-white/10 aspect-[9/16] group">
+              <video class="gallery-video w-full h-full object-cover" preload="none" playsinline muted loop poster="./assets/videos/video4-poster.webp">
+                <source src="./assets/videos/video4.mp4" type="video/mp4" />
+                <img src="./assets/images/4.webp" alt="Tatsu Sushi Impression 4" class="w-full h-full object-cover" />
+              </video>
+              <div class="video-overlay absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent flex flex-col justify-between p-3.5 transition-opacity">
+                <div class="flex justify-end">
+                  <button type="button" class="video-mute-btn w-9 h-9 rounded-full bg-black/55 hover:bg-black/80 text-white border border-white/20 flex items-center justify-center" aria-label="Ton ein- oder ausschalten" data-muted="true">
+                    <svg class="w-4 h-4 icon-muted" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 9.75 19.5 12m0 0 2.25 2.25M19.5 12l2.25-2.25M19.5 12l-2.25 2.25m-10.5-6 4.72-4.72a.75.75 0 0 1 1.28.53v15.88a.75.75 0 0 1-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.009 9.009 0 0 1 2.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75Z" /></svg>
+                    <svg class="w-4 h-4 icon-unmuted hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 0 1 0 12.728M16.463 8.288a5.25 5.25 0 0 1 0 7.424M6.75 8.25l4.72-4.72a.75.75 0 0 1 1.28.53v15.88a.75.75 0 0 1-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.009 9.009 0 0 1 2.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75Z" /></svg>
+                  </button>
+                </div>
+                <button type="button" class="video-play-btn mx-auto w-14 h-14 rounded-full bg-tatsu-red/90 hover:bg-tatsu-red text-white flex items-center justify-center shadow-xl border border-tatsu-gold/40 transition-transform group-hover:scale-105" aria-label="Video abspielen oder pausieren">
+                  <svg class="w-6 h-6 ml-0.5 icon-play" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg>
+                  <svg class="w-6 h-6 icon-pause hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z" /></svg>
+                </button>
+                <p class="text-xs text-white/90 font-medium">Sushi-Erlebnis im Tatsu</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== G. TISCHRESERVIERUNG ==================== -->
+    <section id="reservierung" class="relative py-20 sm:py-28 bg-tatsu-cream seigaiha-pattern">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <!-- Left Info -->
+          <div class="lg:col-span-5 reveal reveal-left">
+            <div class="flex items-center gap-3 mb-3">
+              <span class="h-px w-10 bg-tatsu-red"></span>
+              <span class="text-xs uppercase tracking-[0.28em] text-tatsu-red font-semibold">Tischreservierung</span>
+            </div>
+            <h2 class="font-display text-4xl sm:text-5xl font-semibold text-tatsu-charcoal leading-tight">
+              Reservieren Sie Ihren Tisch
+            </h2>
+            <p class="mt-4 text-base text-tatsu-charcoal/80 leading-relaxed">
+              Genießen Sie besondere Momente bei Tatsu Sushi &amp; More. Senden Sie uns Ihre Reservierungsanfrage ganz einfach per WhatsApp.
+            </p>
+
+            <div class="mt-8 bg-tatsu-charcoal text-white rounded-2xl p-6 sm:p-7 border border-tatsu-gold/30 shadow-luxury space-y-5">
+              <div>
+                <p class="text-xs uppercase tracking-[0.22em] text-tatsu-gold font-semibold">Öffnungszeiten</p>
+                <ul class="mt-2.5 space-y-1.5 text-sm text-tatsu-cream/85">
+                  <li class="flex justify-between gap-4">
+                    <span>Montag – Freitag</span>
+                    <span class="font-medium text-white">11:00–14:30 &amp; 17:00–22:00</span>
+                  </li>
+                  <li class="flex justify-between gap-4">
+                    <span>Samstag – Sonntag</span>
+                    <span class="font-medium text-white">17:00–22:00 Uhr</span>
+                  </li>
+                </ul>
+              </div>
+              <div class="pt-4 border-t border-white/10">
+                <p class="text-xs text-tatsu-gold-light leading-relaxed">
+                  <strong>Wichtiger Hinweis:</strong> Die Reservierung ist erst nach Bestätigung durch unser Team gültig.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Form -->
+          <div class="lg:col-span-7 reveal reveal-right reveal-delay-1">
+            <form id="reservation-form" novalidate class="bg-white rounded-3xl border border-tatsu-gold/30 p-6 sm:p-9 shadow-luxury space-y-5">
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="res-name" class="block text-xs font-semibold uppercase tracking-wider text-tatsu-charcoal/80 mb-2">Name *</label>
+                  <input type="text" id="res-name" name="name" required autocomplete="name" placeholder="Max Mustermann" class="w-full px-4 py-3 rounded-xl bg-tatsu-cream/50 border border-tatsu-gold/30 text-sm focus:bg-white focus:border-tatsu-red focus:outline-none" />
+                </div>
+                <div>
+                  <label for="res-phone" class="block text-xs font-semibold uppercase tracking-wider text-tatsu-charcoal/80 mb-2">Telefonnummer *</label>
+                  <input type="tel" id="res-phone" name="phone" required autocomplete="tel" placeholder="+49 170 1234567" class="w-full px-4 py-3 rounded-xl bg-tatsu-cream/50 border border-tatsu-gold/30 text-sm focus:bg-white focus:border-tatsu-red focus:outline-none" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-3 gap-5">
+                <div>
+                  <label for="res-date" class="block text-xs font-semibold uppercase tracking-wider text-tatsu-charcoal/80 mb-2">Datum *</label>
+                  <input type="date" id="res-date" name="date" required class="w-full px-4 py-3 rounded-xl bg-tatsu-cream/50 border border-tatsu-gold/30 text-sm focus:bg-white focus:border-tatsu-red focus:outline-none" />
+                </div>
+                <div>
+                  <label for="res-time" class="block text-xs font-semibold uppercase tracking-wider text-tatsu-charcoal/80 mb-2">Uhrzeit *</label>
+                  <select id="res-time" name="time" required class="w-full px-4 py-3 rounded-xl bg-tatsu-cream/50 border border-tatsu-gold/30 text-sm focus:bg-white focus:border-tatsu-red focus:outline-none">
+                    <option value="">Bitte Datum wählen</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="res-guests" class="block text-xs font-semibold uppercase tracking-wider text-tatsu-charcoal/80 mb-2">Personen *</label>
+                  <select id="res-guests" name="guests" required class="w-full px-4 py-3 rounded-xl bg-tatsu-cream/50 border border-tatsu-gold/30 text-sm focus:bg-white focus:border-tatsu-red focus:outline-none">
+                    <option value="1">1 Person</option>
+                    <option value="2" selected>2 Personen</option>
+                    <option value="3">3 Personen</option>
+                    <option value="4">4 Personen</option>
+                    <option value="5">5 Personen</option>
+                    <option value="6">6 Personen</option>
+                    <option value="7">7 Personen</option>
+                    <option value="8">8 Personen</option>
+                    <option value="9+">9 oder mehr Personen</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="res-notes" class="block text-xs font-semibold uppercase tracking-wider text-tatsu-charcoal/80 mb-2">Besondere Wünsche (optional)</label>
+                <textarea id="res-notes" name="notes" rows="3" placeholder="z. B. Kinderstuhl, Allergien, besonderer Anlass…" class="w-full px-4 py-3 rounded-xl bg-tatsu-cream/50 border border-tatsu-gold/30 text-sm focus:bg-white focus:border-tatsu-red focus:outline-none resize-none"></textarea>
+              </div>
+
+              <!-- Validation / Feedback Box -->
+              <div id="res-feedback" class="hidden rounded-xl p-4 text-sm"></div>
+
+              <button
+                type="submit"
+                id="res-submit-btn"
+                class="btn-luxury-red w-full py-4 px-6 rounded-full text-white font-semibold text-sm tracking-wide border border-tatsu-gold/30 flex items-center justify-center gap-2.5"
+              >
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.97.57 3.81 1.56 5.37L2 22l4.78-1.52A9.96 9.96 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2Zm5.82 14.12c-.25.7-1.45 1.33-2 1.41-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.68-.62-2.96-1.28-4.89-4.27-5.04-4.47-.15-.2-1.2-1.6-1.2-3.05s.76-2.16 1.03-2.46c.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.31.4-.44.54-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.13.64-.08.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.07.12.07.72-.18 1.42Z"/></svg>
+                Reservierungsanfrage per WhatsApp senden
+              </button>
+
+              <p class="text-center text-xs text-tatsu-charcoal/65">
+                Die Reservierung ist erst nach Bestätigung durch unser Team gültig.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== H. KONTAKT & ANFAHRT ==================== -->
+    <section id="kontakt" class="relative py-20 sm:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <div class="inline-flex items-center gap-3 mb-3">
+            <span class="h-px w-8 bg-tatsu-red"></span>
+            <span class="text-xs uppercase tracking-[0.28em] text-tatsu-red font-semibold">Kontakt &amp; Anfahrt</span>
+            <span class="h-px w-8 bg-tatsu-red"></span>
+          </div>
+          <h2 class="font-display text-4xl sm:text-5xl font-semibold text-tatsu-charcoal">
+            Besuchen Sie uns in München
+          </h2>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+          <!-- Contact Details Card -->
+          <div class="lg:col-span-5 bg-tatsu-cream rounded-3xl border border-tatsu-gold/30 p-7 sm:p-9 flex flex-col justify-between gap-8 reveal reveal-left">
+            <div class="space-y-6">
+              <div>
+                <p class="text-xs uppercase tracking-[0.22em] text-tatsu-red font-semibold">Adresse</p>
+                <p class="font-display text-2xl font-semibold text-tatsu-charcoal mt-1">Tatsu Sushi &amp; More</p>
+                <p class="text-sm text-tatsu-charcoal/80 mt-1">Westendstr. 148<br />80339 München, Deutschland</p>
+              </div>
+
+              <div>
+                <p class="text-xs uppercase tracking-[0.22em] text-tatsu-red font-semibold">Öffnungszeiten</p>
+                <p class="text-sm text-tatsu-charcoal/85 mt-1.5">
+                  <strong>Mo–Fr:</strong> 11:00–14:30 &amp; 17:00–22:00 Uhr<br />
+                  <strong>Sa–So:</strong> 17:00–22:00 Uhr
+                </p>
+              </div>
+
+              <div>
+                <p class="text-xs uppercase tracking-[0.22em] text-tatsu-red font-semibold">Kontakt</p>
+                <p class="text-sm mt-1.5">
+                  E-Mail: <a href="mailto:tatsusushimore@gmail.com" class="text-tatsu-burgundy font-medium hover:underline">tatsusushimore@gmail.com</a>
+                </p>
+                <div id="contact-whatsapp-slot" class="mt-3"></div>
+              </div>
+            </div>
+
+            <div class="space-y-4 pt-6 border-t border-tatsu-gold/30">
+              <div class="flex flex-wrap gap-3">
+                <a
+                  href="https://maps.app.goo.gl/ELSYmd6kctbZZr7b7"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex-1 min-w-[140px] inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-tatsu-charcoal hover:bg-tatsu-red text-white text-xs sm:text-sm font-semibold transition-colors"
+                >
+                  Route planen
+                </a>
+                <a
+                  href="mailto:tatsusushimore@gmail.com"
+                  class="flex-1 min-w-[140px] inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full border border-tatsu-charcoal/25 hover:border-tatsu-red text-tatsu-charcoal hover:text-tatsu-red text-xs sm:text-sm font-semibold transition-colors"
+                >
+                  E-Mail senden
+                </a>
+              </div>
+
+              <div class="flex items-center gap-3 pt-1">
+                <a
+                  href="https://www.instagram.com/tatsusushimore"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Tatsu Sushi & More auf Instagram"
+                  class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-tatsu-gold/30 text-xs font-medium text-tatsu-charcoal hover:border-tatsu-red hover:text-tatsu-red transition-colors"
+                >
+                  Instagram
+                </a>
+                <a
+                  href="https://www.facebook.com/share/1E1t9NwES2/?mibextid=wwXIfr"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Tatsu Sushi & More auf Facebook"
+                  class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-tatsu-gold/30 text-xs font-medium text-tatsu-charcoal hover:border-tatsu-red hover:text-tatsu-red transition-colors"
+                >
+                  Facebook
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Google Maps with DSGVO 2-Click Privacy Consent -->
+          <div class="lg:col-span-7 reveal reveal-right reveal-delay-1">
+            <div class="relative h-full min-h-[360px] sm:min-h-[440px] rounded-3xl overflow-hidden border border-tatsu-gold/30 bg-tatsu-charcoal shadow-luxury">
+              <div id="map-consent-placeholder" class="absolute inset-0 flex flex-col items-center justify-center text-center p-8 bg-tatsu-charcoal text-white seigaiha-dark">
+                <div class="w-14 h-14 rounded-full bg-tatsu-red/20 border border-tatsu-gold/40 flex items-center justify-center mb-4">
+                  <svg class="w-6 h-6 text-tatsu-gold" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" /></svg>
+                </div>
+                <h3 class="font-display text-2xl sm:text-3xl text-white">Interaktive Karte laden</h3>
+                <p class="mt-2 max-w-md text-xs sm:text-sm text-tatsu-cream/75 leading-relaxed">
+                  Zum Schutz Ihrer Privatsphäre wird Google Maps erst nach Ihrer Einwilligung geladen. Dabei können Daten (z. B. Ihre IP-Adresse) an Google übertragen werden.
+                </p>
+                <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+                  <button type="button" id="load-maps-btn" class="px-6 py-3 rounded-full bg-tatsu-red hover:bg-tatsu-burgundy text-white text-xs sm:text-sm font-semibold transition-colors">
+                    Google Maps laden
+                  </button>
+                  <a href="https://maps.app.goo.gl/ELSYmd6kctbZZr7b7" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-full border border-tatsu-gold/45 text-tatsu-gold-light hover:bg-white/5 text-xs sm:text-sm font-medium transition-colors">
+                    Direkt in Google Maps öffnen
+                  </a>
+                </div>
+              </div>
+              <div id="map-iframe-mount" class="w-full h-full hidden"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== I. FOOTER ==================== -->
+  <footer class="relative obsidian-surface text-tatsu-cream/80 border-t border-tatsu-gold/30 overflow-hidden">
+    <div class="gold-hairline absolute top-0 inset-x-0"></div>
+    <span class="pointer-events-none select-none absolute -bottom-10 left-1/2 -translate-x-1/2 font-display text-[9rem] sm:text-[13rem] font-semibold tracking-[0.25em] text-white/[0.025] leading-none whitespace-nowrap" aria-hidden="true">TATSU</span>
+    <div class="relative max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-16 sm:py-20">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        <!-- Brand -->
+        <div class="space-y-4">
+          <a href="#startseite" class="inline-flex items-center gap-3">
+            <img src="./assets/images/logo.webp" alt="Tatsu Sushi & More Logo" class="w-12 h-12 rounded-full bg-white p-0.5 border border-tatsu-gold/50" loading="lazy" />
+            <div>
+              <span class="font-display text-2xl font-semibold tracking-wider text-white block leading-none">TATSU</span>
+              <span class="text-[10px] tracking-[0.25em] uppercase text-tatsu-gold">Sushi &amp; More</span>
+            </div>
+          </a>
+          <p class="text-xs sm:text-sm text-tatsu-cream/65 leading-relaxed">
+            Japanische Genussmomente im Herzen Münchens – frisches Sushi, aromatische Ramen und ausgewählte asiatische Spezialitäten.
+          </p>
+        </div>
+
+        <!-- Address & Hours -->
+        <div class="space-y-2.5 text-sm">
+          <h3 class="font-display text-xl text-white">Standort &amp; Zeiten</h3>
+          <p class="text-tatsu-cream/75">Westendstr. 148<br />80339 München, Deutschland</p>
+          <p class="text-xs text-tatsu-cream/65 pt-1">
+            Mo–Fr: 11:00–14:30 &amp; 17:00–22:00 Uhr<br />
+            Sa–So: 17:00–22:00 Uhr
+          </p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="space-y-2.5 text-sm">
+          <h3 class="font-display text-xl text-white">Navigation</h3>
+          <ul class="space-y-2 text-tatsu-cream/75">
+            <li><a href="#speisekarte" class="hover:text-tatsu-gold transition-colors">Speisekarte</a></li>
+            <li><a href="#reservierung" class="hover:text-tatsu-gold transition-colors">Tisch reservieren</a></li>
+            <li><a href="#galerie" class="hover:text-tatsu-gold transition-colors">Galerie</a></li>
+            <li><a href="#kontakt" class="hover:text-tatsu-gold transition-colors">Kontakt &amp; Anfahrt</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Legal -->
+        <div class="space-y-2.5 text-sm">
+          <h3 class="font-display text-xl text-white">Kontakt &amp; Rechtliches</h3>
+          <ul class="space-y-2 text-tatsu-cream/75">
+            <li><a href="mailto:tatsusushimore@gmail.com" class="hover:text-tatsu-gold transition-colors">tatsusushimore@gmail.com</a></li>
+            <li class="flex items-center gap-4 pt-1">
+              <a href="https://www.instagram.com/tatsusushimore" target="_blank" rel="noopener noreferrer" class="hover:text-tatsu-gold transition-colors">Instagram</a>
+              <span class="text-white/20">·</span>
+              <a href="https://www.facebook.com/share/1E1t9NwES2/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="hover:text-tatsu-gold transition-colors">Facebook</a>
+            </li>
+            <li class="pt-2"><a href="./impressum.html" class="hover:text-tatsu-gold transition-colors">Impressum</a></li>
+            <li><a href="./datenschutz.html" class="hover:text-tatsu-gold transition-colors">Datenschutzerklärung</a></li>
+            <li><button type="button" id="open-cookie-settings-btn" class="hover:text-tatsu-gold transition-colors text-left">Cookie-Einstellungen</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-tatsu-cream/55">
+        <p>&copy; 2026 Tatsu Sushi &amp; More. Alle Rechte vorbehalten.</p>
+        <p>Webdesign von HoangCaster</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MOBILE FLOATING CART BAR ==================== -->
+  <div id="mobile-cart-bar" class="fixed bottom-4 inset-x-4 z-30 lg:hidden hidden">
+    <button
+      type="button"
+      id="mobile-cart-bar-btn"
+      class="w-full py-3.5 px-5 rounded-full bg-tatsu-red text-white shadow-2xl border border-tatsu-gold/40 flex items-center justify-between text-sm font-semibold"
+    >
+      <span class="flex items-center gap-2.5">
+        <span id="mobile-bar-count" class="w-6 h-6 rounded-full bg-white text-tatsu-red text-xs font-bold flex items-center justify-center">0</span>
+        <span>Warenkorb ansehen</span>
+      </span>
+      <span id="mobile-bar-total" class="font-bold">0,00 €</span>
+    </button>
+  </div>
+
+  <!-- ==================== CART DRAWER & WHATSAPP CHECKOUT ==================== -->
+  <aside id="cart-drawer" class="drawer fixed inset-0 z-50" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Warenkorb" inert>
+    <div id="cart-backdrop" class="absolute inset-0 bg-black/65 backdrop-blur-sm"></div>
+    <div class="drawer-panel absolute right-0 top-0 bottom-0 w-full sm:max-w-md bg-white text-tatsu-charcoal shadow-2xl flex flex-col">
+      <!-- Drawer Header -->
+      <div class="px-6 py-5 border-b border-tatsu-gold/25 flex items-center justify-between bg-tatsu-charcoal text-white">
+        <div>
+          <h2 id="cart-drawer-title" class="font-display text-2xl font-semibold">Dein Warenkorb</h2>
+          <p id="cart-drawer-subtitle" class="text-xs text-tatsu-gold-light">Abholung · Westendstr. 148</p>
+        </div>
+        <button type="button" id="cart-close-btn" aria-label="Warenkorb schließen" class="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+
+      <!-- STEP 1: CART ITEMS -->
+      <div id="cart-step-items" class="flex-1 flex flex-col overflow-hidden">
+        <div id="cart-items-list" class="flex-1 overflow-y-auto p-5 space-y-3.5"></div>
+
+        <div id="cart-footer" class="p-5 border-t border-tatsu-gold/25 bg-tatsu-cream/60 space-y-4">
+          <div class="flex items-center justify-between">
+            <button type="button" id="cart-clear-btn" class="text-xs text-tatsu-charcoal/60 hover:text-tatsu-red underline">Warenkorb leeren</button>
+            <div class="text-right">
+              <span class="text-xs text-tatsu-charcoal/65 block">Gesamt (inkl. MwSt.)</span>
+              <span id="cart-total-display" class="font-display text-2xl font-bold text-tatsu-charcoal">0,00 €</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <button type="button" id="cart-continue-btn" class="py-3 px-4 rounded-full border border-tatsu-charcoal/25 hover:border-tatsu-charcoal text-xs sm:text-sm font-semibold transition-colors">
+              Weiter einkaufen
+            </button>
+            <button type="button" id="cart-checkout-btn" class="py-3 px-4 rounded-full bg-tatsu-red hover:bg-tatsu-burgundy text-white text-xs sm:text-sm font-semibold transition-colors shadow-md">
+              Bestellung fortsetzen
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEP 2: CHECKOUT FORM -->
+      <div id="cart-step-checkout" class="flex-1 flex flex-col overflow-hidden hidden">
+        <form id="checkout-form" novalidate class="flex-1 overflow-y-auto p-5 space-y-4">
+          <button type="button" id="checkout-back-btn" class="text-xs font-semibold text-tatsu-burgundy hover:underline inline-flex items-center gap-1">
+            &larr; Zurück zum Warenkorb
+          </button>
+
+          <div class="p-3.5 rounded-xl bg-tatsu-cream/80 border border-tatsu-gold/30 text-xs flex items-center justify-between">
+            <span id="checkout-summary-count" class="font-medium">0 Artikel</span>
+            <span id="checkout-summary-total" class="font-bold text-tatsu-charcoal text-sm">0,00 €</span>
+          </div>
+
+          <div>
+            <label for="co-name" class="block text-xs font-semibold uppercase tracking-wider text-tatsu-charcoal/80 mb-1.5">Vor- und Nachname *</label>
+            <input type="text" id="co-name" name="name" required autocomplete="name" placeholder="Max Mustermann" class="w-full px-3.5 py-2.5 rounded-xl bg-tatsu-cream/50 border border-tatsu-gold/30 text-sm focus:bg-white focus:border-tatsu-red focus:outline-none" />
+          </div>
+
+          <div>
+            <label for="co-phone" class="block text-xs font-semibold uppercase tracking-wider text-tatsu-charcoal/80 mb-1.5">Telefonnummer *</label>
+            <input type="tel" id="co-phone" name="phone" required autocomplete="tel" placeholder="+49 170 1234567" class="w-full px-3.5 py-2.5 rounded-xl bg-tatsu-cream/50 border border-tatsu-gold/30 text-sm focus:bg-white focus:border-tatsu-red focus:outline-none" />
+          </div>
+
+          <!-- Bestellart: Abholung / Lieferung (Lieferung disabled until confirmed) -->
+          <fieldset>
+            <legend class="block text-xs font-semibold uppercase tracking-wider text-tatsu-charcoal/80 mb-1.5">Bestellart *</legend>
+            <div class="grid grid-cols-2 gap-2.5">
+              <label class="flex items-center gap-2.5 p-3 rounded-xl border-2 border-tatsu-red bg-tatsu-cream/50 cursor-pointer text-sm font-semibold">
+                <input type="radio" name="orderType" value="Abholung" checked class="accent-tatsu-red" />
+                <span>Abholung</span>
+              </label>
+              <label id="co-delivery-label" class="flex items-center gap-2.5 p-3 rounded-xl border border-tatsu-charcoal/15 bg-gray-100 text-tatsu-charcoal/45 cursor-not-allowed text-sm">
+                <input type="radio" id="co-delivery-radio" name="orderType" value="Lieferung" disabled />
+                <div>
+                  <span class="block leading-none">Lieferung</span>
+                  <span class="text-[10px] block mt-0.5">Derzeit nicht aktiv</span>
+                </div>
+              </label>
+            </div>
+          </fieldset>
+
+          <div id="co-address-wrapper" class="hidden">
+            <label for="co-address" class="block text-xs font-semibold uppercase tracking-wider text-tatsu-charcoal/80 mb-1.5">Lieferadresse *</label>
+            <input type="text" id="co-address" name="address" placeholder="Straße, Hausnummer, PLZ München" class="w-full px-3.5 py-2.5 rounded-xl bg-tatsu-cream/50 border border-tatsu-gold/30 text-sm focus:bg-white focus:border-tatsu-red focus:outline-none" />
+          </div>
+
+          <div>
+            <label for="co-time" class="block text-xs font-semibold uppercase tracking-wider text-tatsu-charcoal/80 mb-1.5">Wunschzeit *</label>
+            <input type="text" id="co-time" name="desiredTime" required placeholder="z. B. Schnellstmöglich oder heute 18:30 Uhr" class="w-full px-3.5 py-2.5 rounded-xl bg-tatsu-cream/50 border border-tatsu-gold/30 text-sm focus:bg-white focus:border-tatsu-red focus:outline-none" />
+            <p class="text-[11px] text-tatsu-charcoal/60 mt-1">Öffnungszeiten: Mo–Fr 11:00–14:30 &amp; 17:00–22:00 · Sa–So 17:00–22:00 Uhr</p>
+          </div>
+
+          <div>
+            <label for="co-notes" class="block text-xs font-semibold uppercase tracking-wider text-tatsu-charcoal/80 mb-1.5">Anmerkungen (optional)</label>
+            <textarea id="co-notes" name="notes" rows="2" placeholder="z. B. Stäbchen, Allergien, Sojasauce…" class="w-full px-3.5 py-2.5 rounded-xl bg-tatsu-cream/50 border border-tatsu-gold/30 text-sm focus:bg-white focus:border-tatsu-red focus:outline-none resize-none"></textarea>
+          </div>
+
+          <div id="co-feedback" class="hidden rounded-xl p-3.5 text-xs sm:text-sm"></div>
+
+          <p class="text-xs text-tatsu-burgundy bg-tatsu-cream/90 border border-tatsu-gold/35 rounded-xl p-3">
+            Ihre Bestellung ist erst nach unserer Bestätigung verbindlich. Die Bezahlung erfolgt vor Ort bei Abholung.
+          </p>
+
+          <button type="submit" class="w-full py-3.5 px-5 rounded-full bg-tatsu-red hover:bg-tatsu-burgundy text-white font-semibold text-sm transition-colors shadow-lg flex items-center justify-center gap-2">
+            Bestellung per WhatsApp senden
+          </button>
+        </form>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==================== DISH DETAIL & VARIANT MODAL ==================== -->
+  <div id="dish-modal" class="modal-backdrop fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-black/70 backdrop-blur-sm" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-dish-name">
+    <div class="bg-white text-tatsu-charcoal w-full sm:max-w-lg rounded-t-3xl sm:rounded-3xl shadow-2xl border border-tatsu-gold/30 max-h-[90vh] flex flex-col overflow-hidden">
+      <div class="px-6 py-5 border-b border-tatsu-gold/20 flex items-start justify-between gap-4 bg-tatsu-cream/50">
+        <div>
+          <span id="modal-dish-number" class="text-xs font-semibold uppercase tracking-widest text-tatsu-red"></span>
+          <h3 id="modal-dish-name" class="font-display text-2xl sm:text-3xl font-semibold text-tatsu-charcoal leading-tight"></h3>
+        </div>
+        <button type="button" id="dish-modal-close" aria-label="Dialog schließen" class="w-9 h-9 rounded-full bg-white border border-tatsu-gold/30 flex items-center justify-center text-tatsu-charcoal hover:text-tatsu-red shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+      <div id="dish-modal-body" class="p-6 overflow-y-auto space-y-5"></div>
+    </div>
+  </div>
+
+  <!-- ==================== ALLERGENE & ZUSATZSTOFFE MODAL ==================== -->
+  <div id="allergens-modal" class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Allergene und Zusatzstoffe">
+    <div class="bg-white text-tatsu-charcoal w-full max-w-2xl rounded-3xl shadow-2xl border border-tatsu-gold/30 max-h-[88vh] flex flex-col overflow-hidden">
+      <div class="px-6 py-5 border-b border-tatsu-gold/20 flex items-center justify-between bg-tatsu-charcoal text-white">
+        <h3 class="font-display text-2xl sm:text-3xl">Allergene &amp; Zusatzstoffe</h3>
+        <button type="button" id="allergens-modal-close" aria-label="Schließen" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+      <div id="allergens-modal-body" class="p-6 overflow-y-auto space-y-6 text-sm"></div>
+    </div>
+  </div>
+
+  <!-- ==================== GALLERY LIGHTBOX MODAL ==================== -->
+  <div id="lightbox-modal" class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/90 backdrop-blur-md" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Bildansicht">
+    <button type="button" id="lightbox-close" aria-label="Schließen" class="absolute top-5 right-5 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" /></svg>
+    </button>
+    <figure class="max-w-5xl min-w-0 flex flex-col items-center">
+      <img id="lightbox-img" draggable="false" alt="" class="w-auto rounded-2xl shadow-2xl object-contain border border-tatsu-gold/30" />
+      <figcaption id="lightbox-caption" aria-live="polite" class="mt-3 text-sm text-tatsu-cream/85 text-center"></figcaption>
+    </figure>
+    <nav class="lightbox-controls absolute flex items-center gap-5 text-tatsu-gold-light" aria-label="Bilder durchblättern">
+      <button type="button" id="lightbox-prev" aria-label="Vorheriges Bild" class="w-11 h-11 rounded-full grid place-items-center border border-tatsu-gold/35 bg-white/5 hover:bg-white/15 transition-colors">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+      </button>
+      <span id="lightbox-count" class="text-xs tabular-nums tracking-[.2em]"></span>
+      <button type="button" id="lightbox-next" aria-label="Nächstes Bild" class="w-11 h-11 rounded-full grid place-items-center border border-tatsu-gold/35 bg-white/5 hover:bg-white/15 transition-colors">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      </button>
+    </nav>
+  </div>
+
+  <!-- ==================== COOKIE-EINSTELLUNGEN MODAL ==================== -->
+  <div id="cookie-modal" class="modal-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Cookie-Einstellungen">
+    <div class="bg-white text-tatsu-charcoal w-full max-w-lg rounded-3xl shadow-2xl border border-tatsu-gold/30 overflow-hidden">
+      <div class="px-6 py-5 border-b border-tatsu-gold/20 flex items-center justify-between bg-tatsu-charcoal text-white">
+        <h3 class="font-display text-2xl">Cookie- &amp; Datenschutzeinstellungen</h3>
+        <button type="button" id="cookie-modal-close" aria-label="Schließen" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" /></svg>
+        </button>
+      </div>
+      <div class="p-6 space-y-5 text-sm">
+        <div class="flex items-start justify-between gap-4 pb-4 border-b border-tatsu-gold/20">
+          <div>
+            <p class="font-semibold text-tatsu-charcoal">Technisch notwendig</p>
+            <p class="text-xs text-tatsu-charcoal/70 mt-0.5">Lokale Speicherung für Warenkorb und Ihre Datenschutzauswahl. Kein Werbe-Tracking.</p>
+          </div>
+          <span class="text-xs font-semibold text-tatsu-burgundy bg-tatsu-cream px-2.5 py-1 rounded-full shrink-0">Immer aktiv</span>
+        </div>
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <p class="font-semibold text-tatsu-charcoal">Google Maps (Externe Inhalte)</p>
+            <p class="text-xs text-tatsu-charcoal/70 mt-0.5">Lädt die interaktive Standortkarte von Google Ireland Limited.</p>
+          </div>
+          <label class="inline-flex items-center cursor-pointer shrink-0">
+            <input type="checkbox" id="cookie-maps-toggle" class="w-5 h-5 accent-tatsu-red rounded" />
+          </label>
+        </div>
+        <div class="pt-2 flex justify-end gap-3">
+          <button type="button" id="cookie-save-btn" class="px-6 py-2.5 rounded-full bg-tatsu-red hover:bg-tatsu-burgundy text-white text-xs sm:text-sm font-semibold transition-colors">
+            Einstellungen speichern
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST CONTAINER ==================== -->
+  <div id="toast-container" class="fixed bottom-20 lg:bottom-6 right-4 sm:right-6 z-[45] flex flex-col gap-2 pointer-events-none" aria-live="polite"></div>
+
+  <script defer src="./assets/app.js"></script>
+</body>
+</html>
